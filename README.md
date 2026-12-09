@@ -7,9 +7,7 @@ Early in drug discovery, human PK is hard to know before a compound reaches the 
 ## What it does
 
 1. Predicts human **half-life (t1/2)** and **volume of distribution (VDss)** from structure, each with its own model.
-2. Derives **clearance** from the two predictions instead of training it as a separate target:
-
-CL = 0.693 x VDss / t1/2
+2. Derives **clearance** from the two predictions instead of training it as a separate target: CL = 0.693 x VDss / t1/2
 
 3. Draws illustrative **one-compartment IV bolus** curves, C(t) = Dose / V x exp(-0.693 t / t1/2), from observed and from predicted parameters.
 
